@@ -6,6 +6,9 @@
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
+<!-- direct-app-cta -->
+> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-pdd-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+
 **Zero-dependency CLI & MCP server** for **Pinduoduo (拼多多)** `goods_id` URL parsing, multi-SKU group-buy price analysis, product review defect extraction, and pay-as-you-go USD TCO auditing across all **15 live Pinduoduo sync endpoints** — 100% deterministic offline, with optional **zero-signup live sandbox** (`POST /api/v1/sandbox/token`).
 
 > **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (Pinduoduo 15 live sync endpoints from $3.00/1K: `search`/`product_detail` $5.56/1K, `shop_info`/`subsidy_check` $6.00/1K, `reviews` $16.67/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 126 platforms / 944 capabilities.
