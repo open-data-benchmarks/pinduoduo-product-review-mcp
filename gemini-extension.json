@@ -1,0 +1,16 @@
+{
+  "name": "pinduoduo-product-review-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI & MCP server for Pinduoduo (\u62fc\u591a\u591a) goods_id URL parsing, SKU group-buy price analysis, review defect extraction, and USD TCO auditing across 15 live sync endpoints.",
+  "mcpServers": {
+    "pinduoduo-product-review-mcp": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/cli.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
