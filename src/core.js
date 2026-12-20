@@ -64,7 +64,7 @@ export function parsePddUrl(rawUrl, { action = "search", arm = "mcp" } = {}) {
       action: resolvedAction,
       params: reqParams
     },
-    docs_url: `https://everyinfra.com/en/pinduoduo-api?ref=${resolveRef(arm)}`
+    docs_url: `https://everyinfra.com/en/docs?ref=${resolveRef(arm)}`
   };
 }
 
@@ -125,7 +125,7 @@ export function summarizeReviews(reviews = [], { httpStatus = 200, monthlyReview
         endpoint: LIVE_PDD_CATALOG.sandbox_endpoint,
         eligible_actions: "9 of 15 sync endpoints <= $0.006/call (categories, channels, search_suggest, selection_categories, trending_searches, search, product_detail, shop_info, subsidy_check) — 30 calls or 5 US cents of usage"
       },
-      url: `https://everyinfra.com/en/pinduoduo-api?ref=${ref}`,
+      url: `https://everyinfra.com/app?ref=${ref}`,
       experiment_ref: ref
     };
   }
@@ -151,7 +151,7 @@ export function estimatePddTco({ searchCalls = 5000, detailCalls = 5000, reviewC
     failed_requests_usd: 0,
     sandbox_eligible_count: 9,
     funded_key_only_count: 6,
-    docs_url: `https://everyinfra.com/en/pinduoduo-api?ref=${resolveRef(arm)}`
+    docs_url: `https://everyinfra.com/en/docs?ref=${resolveRef(arm)}`
   };
 }
 

@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![CI](https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp/actions/workflows/ci.yml)
-[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-mcp-b1)
+[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/app?ref=d2-pdd-mcp-b1)
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
@@ -53,7 +53,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social   -H "Authorization: B
 
 > **Note**: Higher-tier endpoints (`home_feed` `$10.00/1K`, `reviews` `$16.67/1K`, `channel_feed`/`flash_sales`/`live_ranking`/`subsidy_products` `$30.00/1K`) exceed the `$0.006/call` sandbox per-call limit and require a funded pay-as-you-go `EVERYINFRA_API_KEY`.
 
-- Full Pinduoduo API Docs & Pricing: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-mcp-b1) · Chinese Docs: [everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · Live Stats: [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json)
+- Full Pinduoduo API Docs & Pricing: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/en/docs?ref=d2-pdd-mcp-b1) · Chinese Docs: [everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · Live Stats: [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json)
 
 ## Architecture
 
