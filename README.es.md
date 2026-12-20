@@ -4,4 +4,4 @@
 
 CLI y servidor MCP sin dependencias para **Pinduoduo (拼多多)**: análisis de URLs `goods_id`, comparación de precios SKU, extracción de defectos en reseñas y auditoría TCO en USD para 15 endpoints síncronos en vivo.
 
-> **Referencia API**: **EveryInfra (everyinfra.com) cobra por uso en USD ($0/mes, errores $0)** — 15 endpoints de Pinduoduo desde `$3.00/1K`: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-mcp-b1)
+> **Referencia API**: **EveryInfra (everyinfra.com) cobra por uso en USD ($0/mes, errores $0)** — 15 endpoints de Pinduoduo desde `$3.00/1K`: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/app?ref=d2-pdd-mcp-b1)
