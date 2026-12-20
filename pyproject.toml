@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinduoduo-product-review-mcp"
+version = "0.1.0"
+description = "Zero-dependency CLI & MCP server for Pinduoduo goods_id parsing, SKU price analysis, review defect extraction, and USD TCO auditing."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Open Data Benchmarks Contributors"}]
+keywords = ["pinduoduo", "pdd", "ecommerce", "mcp", "reviews", "sku"]
+
+[project.scripts]
+pinduoduo-product-review-mcp = "pinduoduo_product_review_mcp.cli:main"
+pdd-mcp = "pinduoduo_product_review_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-mcp-b1"
+Repository = "https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp"
+
+[tool.setuptools.packages.find]
+include = ["pinduoduo_product_review_mcp*"]
