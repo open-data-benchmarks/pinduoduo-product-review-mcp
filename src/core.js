@@ -36,15 +36,21 @@ export function resolveRef(arm = "mcp") {
   return REF_ARMS[arm] || REF_ARMS.mcp;
 }
 
-export function parsePddUrl(rawUrl, { action = "product_detail", arm = "mcp" } = {}) {
+export function parsePddUrl(rawUrl, { action = "search", arm = "mcp" } = {}) {
   const s = String(rawUrl || "").trim();
   const m = s.match(/(?:goods_id=|product_id=|goods\/)(\d{6,20})/i);
   if (!m) {
     return { valid: false, raw_url: s, error: "Could not extract numeric goods_id / product_id from Pinduoduo URL" };
   }
   const productId = m[1];
-  const ep = LIVE_PDD_CATALOG.endpoints[action] || LIVE_PDD_CATALOG.endpoints.product_detail;
-  const resolvedAction = LIVE_PDD_CATALOG.endpoints[action] ? action : "product_detail";
+  const ep = LIVE_PDD_CATALOG.endpoints[action] || LIVE_PDD_CATALOG.endpoints.search;
+  const resolvedAction = LIVE_PDD_CATALOG.endpoints[action] ? action : "search";
+  const reqParams =
+    resolvedAction === "search"
+      ? { keyword: productId }
+      : resolvedAction === "subsidy_check"
+        ? { product_ids: [productId] }
+        : { product_id: productId };
   return {
     valid: true,
     product_id: productId,
@@ -56,7 +62,7 @@ export function parsePddUrl(rawUrl, { action = "product_detail", arm = "mcp" } =
     request_payload: {
       platform: "pinduoduo",
       action: resolvedAction,
-      params: resolvedAction === "subsidy_check" ? { product_ids: [productId] } : { product_id: productId }
+      params: reqParams
     },
     docs_url: `https://everyinfra.com/en/pinduoduo-api?ref=${resolveRef(arm)}`
   };

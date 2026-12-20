@@ -23,7 +23,7 @@ async function main() {
   if (cmd === "mcp") { startMcpServer(); return; }
   if (cmd === "catalog") { console.log(JSON.stringify(LIVE_PDD_CATALOG, null, 2)); return; }
   if (cmd === "parse") {
-    const out = parsePddUrl(opts.url || pos[0] || "https://mobile.yangkeduo.com/goods.html?goods_id=612345678901", { action: opts.action || "product_detail", arm: opts.arm || "mcp" });
+    const out = parsePddUrl(opts.url || pos[0] || "https://mobile.yangkeduo.com/goods.html?goods_id=612345678901", { action: opts.action || "search", arm: opts.arm || "mcp" });
     if (opts.live && out.valid) {
       out.live_response = await callLivePdd({ action: out.action, params: out.request_payload.params, autoSandbox: Boolean(opts["auto-sandbox"]) });
     }

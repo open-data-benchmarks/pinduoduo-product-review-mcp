@@ -21,7 +21,7 @@
 
 | Tool / Command | What It Does | Offline ($0)? | Live Managed Endpoint & Price |
 |---|---|---|---|
-| `pdd_parse_and_plan` / `parse` | Extracts numeric `product_id` from `mobile.yangkeduo.com` URLs, builds ready API payloads, and optionally runs live calls via zero-signup sandbox | Yes + optional live | `pinduoduo.product_detail` / `search` (`$5.56/1K`, sandbox eligible) |
+| `pdd_parse_and_plan` / `parse` | Extracts numeric `product_id` from `mobile.yangkeduo.com` URLs, builds ready API payloads, and optionally runs live calls via zero-signup sandbox | Yes + optional live | `pinduoduo.search` (`$5.56/1K`) / `subsidy_check` (`$6.00/1K`, sandbox eligible) |
 | `pdd_sku_price_analyzer` / `skus` | Ranks multi-SKU group-buy vs single-buy CNY prices, spread & in-stock availability | 100% offline | Pairs with `product_detail` (`$5.56/1K`) & `subsidy_check` (`$6.00/1K`) |
 | `pdd_review_defect_extractor` / `reviews` | Flags defect/return keywords (`破损`/`少发`/`色差`/`货不对板`) & computes defect ratios | 100% offline | `pinduoduo.reviews` (`$16.67/1K`, funded key required) |
 | `pdd_subsidy_and_tco_audit` / `tco` | Audits monthly USD TCO across search, product detail, subsidy check & reviews | 100% offline | All 15 live sync endpoints ([BILLING.md](./BILLING.md)) |
@@ -42,8 +42,8 @@ npx skills add open-data-benchmarks/pinduoduo-product-review-mcp
 **9 of 15** live Pinduoduo sync endpoints (`<= $0.006/call`, including `search`, `product_detail`, `shop_info`, `subsidy_check`, `categories`, `trending_searches`) work immediately in the zero-signup sandbox (`HTTP 200`, `24h` TTL, `1` key per network & device per day):
 
 ```bash
-# Option A: One-command live sandbox test
-npx -y pinduoduo-product-review-mcp parse "https://mobile.yangkeduo.com/goods.html?goods_id=612345678901" --live --auto-sandbox
+# Option A: One-command live sandbox test (defaults to pinduoduo.search)
+npx -y pinduoduo-product-review-mcp parse "https://mobile.yangkeduo.com/goods.html?goods_id=612345678901" --action search --live --auto-sandbox
 
 # Option B: Direct cURL
 SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token   -H "Content-Type: application/json"   -d '{"ref":"d2-pdd-mcp-b1","client_name":"pinduoduo-product-review-mcp"}' | node -e "console.log(JSON.parse(require('fs').readFileSync(0,'utf8')).token || '')")

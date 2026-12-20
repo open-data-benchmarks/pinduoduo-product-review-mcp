@@ -39,14 +39,20 @@ def resolve_ref(arm: str = "mcp") -> str:
     return REF_ARMS.get(arm, REF_ARMS["mcp"])
 
 
-def parse_pdd_url(raw_url: str, action: str = "product_detail", arm: str = "mcp") -> dict[str, Any]:
+def parse_pdd_url(raw_url: str, action: str = "search", arm: str = "mcp") -> dict[str, Any]:
     s = str(raw_url or "").strip()
     m = re.search(r"(?:goods_id=|product_id=|goods/)(\d{6,20})", s, re.I)
     if not m:
         return {"valid": False, "raw_url": s, "error": "Could not extract numeric goods_id / product_id"}
     pid = m.group(1)
-    resolved_action = action if action in LIVE_PDD_CATALOG["endpoints"] else "product_detail"
+    resolved_action = action if action in LIVE_PDD_CATALOG["endpoints"] else "search"
     ep = LIVE_PDD_CATALOG["endpoints"][resolved_action]
+    if resolved_action == "search":
+        req_params = {"keyword": pid}
+    elif resolved_action == "subsidy_check":
+        req_params = {"product_ids": [pid]}
+    else:
+        req_params = {"product_id": pid}
     return {
         "valid": True,
         "product_id": pid,
@@ -58,7 +64,7 @@ def parse_pdd_url(raw_url: str, action: str = "product_detail", arm: str = "mcp"
         "request_payload": {
             "platform": "pinduoduo",
             "action": resolved_action,
-            "params": {"product_ids": [pid]} if resolved_action == "subsidy_check" else {"product_id": pid},
+            "params": req_params,
         },
         "docs_url": f"https://everyinfra.com/en/pinduoduo-api?ref={resolve_ref(arm)}",
     }

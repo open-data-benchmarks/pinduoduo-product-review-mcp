@@ -28,7 +28,7 @@ def _run_mcp() -> None:
         elif method == "tools/call":
             name, args = params.get("name"), params.get("arguments") or {}
             if name == "pdd_parse_and_plan":
-                out = parse_pdd_url(args["url"], action=args.get("action", "product_detail"), arm=args.get("arm", "mcp"))
+                out = parse_pdd_url(args["url"], action=args.get("action", "search"), arm=args.get("arm", "mcp"))
                 if args.get("live") and out.get("valid"):
                     st, body = call_live_pdd(out["action"], out["request_payload"]["params"], auto_sandbox=bool(args.get("auto_sandbox")))
                     out["live_response"] = {"status": st, "data": body}
@@ -54,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("catalog")
     pp = sub.add_parser("parse")
     pp.add_argument("url")
-    pp.add_argument("--action", default="product_detail")
+    pp.add_argument("--action", default="search")
     pp.add_argument("--live", action="store_true")
     pp.add_argument("--auto-sandbox", action="store_true")
     sub.add_parser("tco")

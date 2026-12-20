@@ -14,12 +14,13 @@ test("catalog has all 15 live Pinduoduo sync endpoints with exact sandbox split"
   assert.equal(LIVE_PDD_CATALOG.endpoints.flash_sales.per_1k_usd, 30.0);
 });
 
-test("parsePddUrl maps goods_id to product_id payload and sandbox flag", () => {
+test("parsePddUrl defaults to search action and maps payload + sandbox flag", () => {
   const detail = parsePddUrl("https://mobile.yangkeduo.com/goods.html?goods_id=612345678901");
   assert.equal(detail.valid, true);
+  assert.equal(detail.action, "search");
   assert.equal(detail.product_id, "612345678901");
   assert.equal(detail.sandbox_eligible, true);
-  assert.equal(detail.request_payload.params.product_id, "612345678901");
+  assert.equal(detail.request_payload.params.keyword, "612345678901");
   const rev = parsePddUrl("https://mobile.yangkeduo.com/goods.html?goods_id=612345678901", { action: "reviews" });
   assert.equal(rev.sandbox_eligible, false);
   assert.equal(rev.rate_per_1k_usd, 16.67);

@@ -4,14 +4,14 @@ import { LIVE_PDD_CATALOG, parsePddUrl, analyzeSkuPrices, summarizeReviews, esti
 const TOOLS = [
   {
     name: "pdd_parse_and_plan",
-    description: "Parse a Pinduoduo URL to extract product_id, build a ready API payload, and optionally run live product_detail via zero-signup sandbox.",
+    description: "Parse a Pinduoduo URL to extract product_id, build a ready API payload, and optionally run live search/subsidy_check via zero-signup sandbox.",
     annotations: { title: "Parse Pinduoduo URL & Plan Request", readOnlyHint: true, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: "object",
       additionalProperties: false,
       properties: {
         url: { type: "string", description: "Pinduoduo product URL containing goods_id or product_id" },
-        action: { type: "string", description: "Target Pinduoduo action (product_detail, reviews, subsidy_check)", default: "product_detail" },
+        action: { type: "string", description: "Target Pinduoduo action (search, subsidy_check, reviews, shop_info)", default: "search" },
         live: { type: "boolean", description: "Execute live API call", default: false },
         auto_sandbox: { type: "boolean", description: "Auto-claim free sandbox token for <= $0.006/call actions", default: false },
         arm: { type: "string", description: "Attribution experiment arm", default: "mcp" }
