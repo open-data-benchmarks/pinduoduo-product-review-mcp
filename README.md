@@ -61,6 +61,14 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social   -H "Authorization: B
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/pinduoduo-product-review-mcp/main/assets/architecture.svg" alt="pinduoduo-product-review-mcp architecture" width="880" />
 </p>
 
+## Related Migration & Benchmark Guides
+
+- [Pinduoduo Subsidy, Shop & Trending API Guide](https://everyinfra.com/en/blog/pinduoduo-subsidy-shop-trending-api-guide?ref=d2-pdd-mcp-b1) — Endpoint breakdown for 10B subsidy checks, trending keywords, and merchant metadata.
+- [Pinduoduo Product & Price Monitor API vs Temu & 1688](https://everyinfra.com/en/blog/pinduoduo-product-price-monitor-api-vs-temu-1688?ref=d2-pdd-mcp-b1) — Cross-platform SKU and pricing sync architecture.
+- [Pinduoduo Reviews & SKU Extraction Architecture](https://everyinfra.com/en/blog/pinduoduo-reviews-sku-extraction-architecture?ref=d2-pdd-mcp-b1) — Production patterns for high-volume review and SKU pipelines.
+- [Pinduoduo API Alternatives: TMAPI vs Apify vs Bright Data](https://everyinfra.com/en/blog/pinduoduo-api-alternatives-tmapi-apify-brightdata?ref=d2-pdd-mcp-b1) — Pay-per-success USD comparison across managed Pinduoduo API providers.
+- [Interactive Browser Playground (Hugging Face Space)](https://huggingface.co/spaces/odb-curator/xiaohongshu-pinduoduo-api-playground) — Test `goods_id` extraction and the 15-endpoint Pinduoduo USD pricing matrix live in-browser.
+
 ## Security & License
 See [SECURITY.md](./SECURITY.md). Licensed under [MIT](./LICENSE).
 
