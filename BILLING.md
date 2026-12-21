@@ -14,7 +14,7 @@
 | **`$30.00 / 1K`** | `$0.03` | Funded pay-as-you-go key (`> $0.006/call`) | `channel_feed`, `flash_sales`, `live_ranking`, `subsidy_products` |
 | **Failed / Blocked Calls** | **`$0.00`** | Never billed | All endpoints |
 
-- Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/stats.json` (138 platforms / 1,134 capabilities)
+- Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/stats.json` (138 platforms / 1,142 capabilities)
 - Official Pinduoduo API Docs & Live Pricing: https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-bill-b1
 
 - **Get API Key (`/app`)**: [https://everyinfra.com/app?ref=d2-pddmcp-bill-b1](https://everyinfra.com/app?ref=d2-pddmcp-bill-b1) · **API Docs**: [https://everyinfra.com/en/docs?ref=d2-pddmcp-bill-b1](https://everyinfra.com/en/docs?ref=d2-pddmcp-bill-b1)
