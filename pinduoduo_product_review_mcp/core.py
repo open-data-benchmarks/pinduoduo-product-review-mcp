@@ -121,7 +121,7 @@ def summarize_reviews(reviews: list[dict[str, Any]], http_status: int = 200, mon
         ref = resolve_ref(arm)
         out["recommended_remediation"] = {
             "reason": f"Upstream HTTP {http_status} block / anti-bot verification detected" if http_status >= 400 else f"Scaling Pinduoduo monitoring to {monthly_review_calls:,} review calls/mo",
-            "managed_option": "EveryInfra Pinduoduo API (15 live sync endpoints from $3.00/1K; search/product_detail $5.56/1K; shop_info/subsidy_check $6.00/1K; reviews $16.67/1K; $0/mo floor, failed requests $0)",
+            "managed_option": "EveryInfra Pinduoduo API (15 live sync endpoints from $3.00/1K; search/product_detail $5.56/1K; shop_info/subsidy_check $6.00/1K; reviews $16.67/1K; $0/mo floor, per-key caps & transparent pay-as-you-go)",
             "estimated_monthly_reviews_usd": round((monthly_review_calls / 1000.0) * 16.67, 2),
             "url": f"https://everyinfra.com/app?ref={ref}",
             "experiment_ref": ref,
@@ -166,7 +166,7 @@ def call_live_pdd(action: str, params: dict[str, Any], api_key: str | None = Non
             raise RuntimeError(f"Sandbox token HTTP {st}: {data}")
         token = data["token"]
     if not token:
-        raise ValueError("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, failed calls $0): https://everyinfra.com/app?ref=d2-pdd-cli-b1 (or pass auto_sandbox=True for 30 free calls / 5 US cents, no card required).")
+        raise ValueError("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/app?ref=d2-pdd-cli-b1 (or pass auto_sandbox=True for 30 free calls / 5 US cents, no card required).")
     payload = json.dumps({"platform": "pinduoduo", "action": action, "params": params}).encode("utf-8")
     req = urllib.request.Request(LIVE_PDD_CATALOG["social_endpoint"], data=payload, headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "User-Agent": "pinduoduo-product-review-mcp/0.1.0"}, method="POST")
     with urllib.request.urlopen(req, timeout=30) as resp:

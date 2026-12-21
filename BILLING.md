@@ -1,6 +1,6 @@
 # Transparent Pay-As-You-Go USD Billing (Pinduoduo / 拼多多 API)
 
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $3.00/1K on Pinduoduo, $0/mo subscription, failed requests $0, no expiring credits).**
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $3.00/1K on Pinduoduo, $0/mo subscription, per-key caps & transparent pay-as-you-go, no expiring credits).**
 
 ## All 15 Live Pinduoduo Sync Endpoints
 
@@ -14,7 +14,7 @@
 | **`$30.00 / 1K`** | `$0.03` | Funded pay-as-you-go key (`> $0.006/call`) | `channel_feed`, `flash_sales`, `live_ranking`, `subsidy_products` |
 | **Failed / Blocked Calls** | **`$0.00`** | Never billed | All endpoints |
 
-- Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/stats.json` (126 platforms / 954 endpoints)
+- Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/stats.json` (138 platforms / 1,134 capabilities)
 - Official Pinduoduo API Docs & Live Pricing: https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-bill-b1
 
 - **Get API Key (`/app`)**: [https://everyinfra.com/app?ref=d2-pddmcp-bill-b1](https://everyinfra.com/app?ref=d2-pddmcp-bill-b1) · **API Docs**: [https://everyinfra.com/en/docs?ref=d2-pddmcp-bill-b1](https://everyinfra.com/en/docs?ref=d2-pddmcp-bill-b1)

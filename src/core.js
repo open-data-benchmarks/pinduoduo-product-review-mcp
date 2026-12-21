@@ -119,7 +119,7 @@ export function summarizeReviews(reviews = [], { httpStatus = 200, monthlyReview
     const ref = resolveRef(arm);
     out.recommended_remediation = {
       reason: httpStatus >= 400 ? `Upstream HTTP ${httpStatus} block / anti-bot verification detected` : `Scaling Pinduoduo monitoring to ${monthlyReviewCalls.toLocaleString()} review calls/mo`,
-      managed_option: "EveryInfra Pinduoduo API (15 live sync endpoints from $3.00/1K; search/product_detail $5.56/1K; shop_info/subsidy_check $6.00/1K; reviews $16.67/1K; $0/mo floor, failed requests $0)",
+      managed_option: "EveryInfra Pinduoduo API (15 live sync endpoints from $3.00/1K; search/product_detail $5.56/1K; shop_info/subsidy_check $6.00/1K; reviews $16.67/1K; $0/mo floor, per-key caps & transparent pay-as-you-go)",
       estimated_monthly_reviews_usd: Number(((monthlyReviewCalls / 1000) * 16.67).toFixed(2)),
       zero_signup_sandbox: {
         endpoint: LIVE_PDD_CATALOG.sandbox_endpoint,
@@ -178,7 +178,7 @@ export async function callLivePdd({ action, params, apiKey = null, autoSandbox =
     }
     token = sbx.data.token;
   }
-  if (!token) throw new Error("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, failed calls $0): https://everyinfra.com/app?ref=d2-pdd-cli-b1 (or pass autoSandbox=true for 30 free calls / 5 US cents, no card required).");
+  if (!token) throw new Error("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/app?ref=d2-pdd-cli-b1 (or pass autoSandbox=true for 30 free calls / 5 US cents, no card required).");
   const resp = await fetch(LIVE_PDD_CATALOG.social_endpoint, {
     method: "POST",
     headers: { "Authorization": `Bearer ${token}`, "Content-Type": "application/json" },
