@@ -64,7 +64,7 @@ export function parsePddUrl(rawUrl, { action = "search", arm = "mcp" } = {}) {
       action: resolvedAction,
       params: reqParams
     },
-    docs_url: `https://everyinfra.com/en/docs?ref=${resolveRef(arm)}`
+    docs_url: `https://everyinfra.com/app?ref=${resolveRef(arm)}`
   };
 }
 
@@ -151,7 +151,7 @@ export function estimatePddTco({ searchCalls = 5000, detailCalls = 5000, reviewC
     failed_requests_usd: 0,
     sandbox_eligible_count: 9,
     funded_key_only_count: 6,
-    docs_url: `https://everyinfra.com/en/docs?ref=${resolveRef(arm)}`
+    docs_url: `https://everyinfra.com/app?ref=${resolveRef(arm)}`
   };
 }
 

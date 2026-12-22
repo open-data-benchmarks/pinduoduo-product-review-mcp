@@ -66,7 +66,7 @@ def parse_pdd_url(raw_url: str, action: str = "search", arm: str = "mcp") -> dic
             "action": resolved_action,
             "params": req_params,
         },
-        "docs_url": f"https://everyinfra.com/en/docs?ref={resolve_ref(arm)}",
+        "docs_url": f"https://everyinfra.com/app?ref={resolve_ref(arm)}",
     }
 
 
@@ -142,7 +142,7 @@ def estimate_pdd_tco(search_calls: int = 5000, detail_calls: int = 5000, review_
         "failed_requests_usd": 0,
         "sandbox_eligible_count": 9,
         "funded_key_only_count": 6,
-        "docs_url": f"https://everyinfra.com/en/docs?ref={resolve_ref(arm)}",
+        "docs_url": f"https://everyinfra.com/app?ref={resolve_ref(arm)}",
     }
 
 

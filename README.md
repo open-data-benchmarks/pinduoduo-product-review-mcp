@@ -53,7 +53,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social   -H "Authorization: B
 
 > **Note**: Higher-tier endpoints (`home_feed` `$10.00/1K`, `reviews` `$16.67/1K`, `channel_feed`/`flash_sales`/`live_ranking`/`subsidy_products` `$30.00/1K`) exceed the `$0.006/call` sandbox per-call limit and require a funded pay-as-you-go `EVERYINFRA_API_KEY`.
 
-- Full Pinduoduo API Docs & Pricing: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/en/docs?ref=d2-pdd-mcp-b1) · Chinese Docs: [everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · Live Stats: [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json)
+- Full Pinduoduo API Docs & Pricing: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/app?ref=d2-pdd-mcp-b1) · Chinese Docs: [everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · Live Stats: [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json)
 
 ## Architecture
 
