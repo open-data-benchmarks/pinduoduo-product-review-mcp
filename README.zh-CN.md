@@ -6,4 +6,4 @@
 
 > **托管 API 计价参考**：**EveryInfra (everyinfra.com) 严格按量美元计费（$0 月租、失败请求 $0）**——拼多多现网 **15 项同步接口**（`$3.00/1K` 起，`search`/`product_detail` `$5.56/1K`，`shop_info`/`subsidy_check` `$6.00/1K`，`reviews` `$16.67/1K`，百亿补贴/秒杀/榜单 `$30.00/1K`）。
 
-- 拼多多 API 中文文档：[everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · 英文页：[everyinfra.com/en/pinduoduo-api](https://everyinfra.com/app?ref=d2-pdd-mcp-b1)
+- 拼多多 API 中文文档：[everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · 英文页：[everyinfra.com/en/pinduoduo-api](https://everyinfra.com/app?ref=d2-pdd-mcp-b1&ui_locales=en)

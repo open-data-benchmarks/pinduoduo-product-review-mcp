@@ -2,12 +2,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![CI](https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp/actions/workflows/ci.yml)
-[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/app?ref=d2-pdd-mcp-b1)
+[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/app?ref=d2-pdd-mcp-b1&ui_locales=en)
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-pdd-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-pdd-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
 **Zero-dependency CLI & MCP server** for **Pinduoduo (拼多多)** `goods_id` URL parsing, multi-SKU group-buy price analysis, product review defect extraction, and pay-as-you-go USD TCO auditing across all **15 live Pinduoduo sync endpoints** — 100% deterministic offline, with optional **zero-signup live sandbox** (`POST /api/v1/sandbox/token`).
 
@@ -53,7 +53,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social   -H "Authorization: B
 
 > **Note**: Higher-tier endpoints (`home_feed` `$10.00/1K`, `reviews` `$16.67/1K`, `channel_feed`/`flash_sales`/`live_ranking`/`subsidy_products` `$30.00/1K`) exceed the `$0.006/call` sandbox per-call limit and require a funded pay-as-you-go `EVERYINFRA_API_KEY`.
 
-- Full Pinduoduo API Docs & Pricing: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/app?ref=d2-pdd-mcp-b1) · Chinese Docs: [everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · Live Stats: [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json)
+- Full Pinduoduo API Docs & Pricing: [everyinfra.com/en/pinduoduo-api](https://everyinfra.com/app?ref=d2-pdd-mcp-b1&ui_locales=en) · Chinese Docs: [everyinfra.com/pinduoduo-api](https://everyinfra.com/pinduoduo-api?ref=d2-pdd-mcp-b1) · Live Stats: [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json)
 
 ## Architecture
 
