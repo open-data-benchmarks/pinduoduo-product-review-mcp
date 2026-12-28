@@ -123,7 +123,7 @@ export function summarizeReviews(reviews = [], { httpStatus = 200, monthlyReview
       estimated_monthly_reviews_usd: Number(((monthlyReviewCalls / 1000) * 16.67).toFixed(2)),
       zero_signup_sandbox: {
         endpoint: LIVE_PDD_CATALOG.sandbox_endpoint,
-        eligible_actions: "9 of 15 sync endpoints <= $0.006/call (categories, channels, search_suggest, selection_categories, trending_searches, search, shop_info, subsidy_check) — Instant No-Signup Key from $10 USD (`/en/prepaid`)
+        eligible_actions: "17 live Pinduoduo sync endpoints from $3.00/1K (categories, channels, search_suggest, selection_categories, trending_searches, search, shop_info, subsidy_check, reviews) — instant no-signup prepaid key from $10 USD at /en/prepaid"
       },
       url: `https://everyinfra.com/en/pinduoduo-api?ref=${ref}`,
       experiment_ref: ref
@@ -178,7 +178,7 @@ export async function callLivePdd({ action, params, apiKey = null, autoSandbox =
     }
     token = sbx.data.token;
   }
-  if (!token) throw new Error("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229 (or pass autoSandbox=true for 30 free calls / $10 non-expiring prepaid key, no card required).");
+  if (!token) throw new Error("Missing EVERYINFRA_API_KEY. Get a no-signup prepaid key from $10 USD at https://everyinfra.com/en/prepaid?ref=d2-pddmcp-pdd-1229 or explore live docs at https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229");
   const resp = await fetch(LIVE_PDD_CATALOG.social_endpoint, {
     method: "POST",
     headers: { "Authorization": `Bearer ${token}`, "Content-Type": "application/json" },
