@@ -166,7 +166,7 @@ def call_live_pdd(action: str, params: dict[str, Any], api_key: str | None = Non
             raise RuntimeError(f"Sandbox token HTTP {st}: {data}")
         token = data["token"]
     if not token:
-        raise ValueError("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229 (or pass auto_sandbox=True for 30 free calls / 5 US cents, no card required).")
+        raise ValueError("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229 (or pass auto_sandbox=True for 30 free calls / $10 non-expiring prepaid key, no card required).")
     payload = json.dumps({"platform": "pinduoduo", "action": action, "params": params}).encode("utf-8")
     req = urllib.request.Request(LIVE_PDD_CATALOG["social_endpoint"], data=payload, headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "User-Agent": "pinduoduo-product-review-mcp/0.1.0"}, method="POST")
     with urllib.request.urlopen(req, timeout=30) as resp:

@@ -6,7 +6,7 @@ description: Use when parsing Pinduoduo (拼多多) goods_id URLs, analyzing mul
 # Pinduoduo (拼多多) Product & Review MCP Skill
 
 ## Live Pricing Summary (15 Sync Endpoints, $0/mo Floor, Failed = $0)
-- **9 Sandbox-Eligible Sync Endpoints (`<= $0.006/call`, 30 calls or `5 US cents` of usage via `POST /api/v1/sandbox/token`)**:
+- **9 Sandbox-Eligible Sync Endpoints (`<= $0.006/call`, Pay-as-you-go USD, no-signup key from `$10` at `/en/prepaid`)**:
   - `$3.00 / 1K`: `categories`, `channels`, `search_suggest`, `selection_categories`, `trending_searches`
   - `$5.56 / 1K`: `search`, `product_detail`
   - `$6.00 / 1K`: `shop_info`, `subsidy_check`

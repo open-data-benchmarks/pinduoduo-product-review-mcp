@@ -50,7 +50,7 @@ const TOOLS = [
   },
   {
     name: "pdd_subsidy_and_tco_audit",
-    description: "Calculate monthly pay-as-you-go USD TCO across Pinduoduo search, product_detail, subsidy_check & reviews.",
+    description: "Calculate monthly pay-as-you-go USD TCO across Pinduoduo search, subsidy_check & reviews.",
     annotations: { title: "Audit Pinduoduo API USD TCO", readOnlyHint: true, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: "object",

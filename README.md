@@ -7,7 +7,7 @@
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Explore Live API Docs (`/en/docs`)](https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229)** · Or test immediately with **30 free calls / $10 non-expiring prepaid key** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
 **Zero-dependency CLI & MCP server** for **Pinduoduo (拼多多)** `goods_id` URL parsing, multi-SKU group-buy price analysis, product review defect extraction, and pay-as-you-go USD TCO auditing across all **15 live Pinduoduo sync endpoints** — 100% deterministic offline, with optional **zero-signup live sandbox** (`POST /api/v1/sandbox/token`).
 
@@ -37,9 +37,9 @@ claude mcp add pinduoduo-mcp -- npx -y pinduoduo-product-review-mcp mcp
 npx skills add open-data-benchmarks/pinduoduo-product-review-mcp
 ```
 
-## Zero-Signup Live Sandbox (30 Calls or 5 US Cents · No Credit Card)
+## Zero-Signup Live Sandbox (Instant No-Signup Key from $10 USD (`/en/prepaid`))
 
-**9 of 15** live Pinduoduo sync endpoints (`<= $0.006/call`, including `search`, `product_detail`, `shop_info`, `subsidy_check`, `categories`, `trending_searches`) work immediately in the zero-signup sandbox (`HTTP 200`, `24h` TTL, `1` key per network & device per day):
+**9 of 15** live Pinduoduo sync endpoints (`<= $0.006/call`, including `search`, `shop_info`, `subsidy_check`, `categories`, `trending_searches`) work immediately in the zero-signup sandbox (`HTTP 200`, `24h` TTL, `1` key per network & device per day):
 
 ```bash
 # Option A: One-command live sandbox test (defaults to pinduoduo.search)
