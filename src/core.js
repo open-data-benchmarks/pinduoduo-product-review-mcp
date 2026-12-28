@@ -64,7 +64,7 @@ export function parsePddUrl(rawUrl, { action = "search", arm = "mcp" } = {}) {
       action: resolvedAction,
       params: reqParams
     },
-    docs_url: `https://everyinfra.com/app?ref=${resolveRef(arm)}&ui_locales=en`
+    docs_url: `https://everyinfra.com/en/pinduoduo-api?ref=${resolveRef(arm)}`
   };
 }
 
@@ -125,7 +125,7 @@ export function summarizeReviews(reviews = [], { httpStatus = 200, monthlyReview
         endpoint: LIVE_PDD_CATALOG.sandbox_endpoint,
         eligible_actions: "9 of 15 sync endpoints <= $0.006/call (categories, channels, search_suggest, selection_categories, trending_searches, search, product_detail, shop_info, subsidy_check) — 30 calls or 5 US cents of usage"
       },
-      url: `https://everyinfra.com/app?ref=${ref}&ui_locales=en`,
+      url: `https://everyinfra.com/en/pinduoduo-api?ref=${ref}`,
       experiment_ref: ref
     };
   }
@@ -151,7 +151,7 @@ export function estimatePddTco({ searchCalls = 5000, detailCalls = 5000, reviewC
     failed_requests_usd: 0,
     sandbox_eligible_count: 9,
     funded_key_only_count: 6,
-    docs_url: `https://everyinfra.com/app?ref=${resolveRef(arm)}&ui_locales=en`
+    docs_url: `https://everyinfra.com/en/pinduoduo-api?ref=${resolveRef(arm)}`
   };
 }
 
@@ -178,7 +178,7 @@ export async function callLivePdd({ action, params, apiKey = null, autoSandbox =
     }
     token = sbx.data.token;
   }
-  if (!token) throw new Error("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/app?ref=d2-pdd-cli-b1&ui_locales=en (or pass autoSandbox=true for 30 free calls / 5 US cents, no card required).");
+  if (!token) throw new Error("Missing EVERYINFRA_API_KEY. Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/en/pinduoduo-api?ref=d2-pddmcp-pdd-1229 (or pass autoSandbox=true for 30 free calls / 5 US cents, no card required).");
   const resp = await fetch(LIVE_PDD_CATALOG.social_endpoint, {
     method: "POST",
     headers: { "Authorization": `Bearer ${token}`, "Content-Type": "application/json" },
