@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-data-benchmarks/pinduoduo-product-review-mcp",
+  "description": "Zero-dep Pinduoduo CLI & MCP for goods_id parsing, SKU price comparison, and review defect audits.",
+  "repository": {
+    "url": "https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pinduoduo-product-review-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
