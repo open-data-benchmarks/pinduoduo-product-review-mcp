@@ -11,7 +11,7 @@
 
 **Zero-dependency CLI & MCP server** for **Pinduoduo (拼多多)** `goods_id` URL parsing, multi-SKU group-buy price analysis, product review defect extraction, and pay-as-you-go USD TCO auditing across **`17` live Pinduoduo capabilities** — 100% deterministic offline, with optional live sync API execution.
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (Pinduoduo `17` live capabilities from `$3.00/1K`: `search` `$5.56/1K`, `shop_info`/`subsidy_check` `$6.00/1K`, `reviews` `$16.67/1K`, `$0/mo` subscription, Failed synchronous calls are not charged)** — unified REST & Hosted MCP across `183` platforms / `1,873` data capabilities (`Data APIs 163/1,804 + SEO / GEO 20/69`) + `17` AI search tools.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (Pinduoduo `17` live capabilities from `$3.00/1K`: `search` `$5.56/1K`, `shop_info`/`subsidy_check` `$6.00/1K`, `reviews` `$16.67/1K`, `$0/mo` subscription, Failed synchronous calls are not charged)** — unified REST & Hosted MCP across `184` platforms / `1,903` data capabilities (`Data APIs 164/1,832 + SEO / GEO 20/71`) + `17` AI search tools.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/pinduoduo-product-review-mcp/main/assets/hero-demo.gif" alt="pinduoduo-product-review-mcp live terminal demo" width="820" />
