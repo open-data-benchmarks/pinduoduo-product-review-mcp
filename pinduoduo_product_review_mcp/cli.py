@@ -20,7 +20,7 @@ def _run_mcp() -> None:
         req = json.loads(line)
         rid, method, params = req.get("id"), req.get("method"), req.get("params") or {}
         if method == "initialize":
-            res = {"jsonrpc": "2.0", "id": rid, "result": {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}}, "serverInfo": {"name": "pinduoduo-product-review-mcp", "version": "0.1.0"}}}
+            res = {"jsonrpc": "2.0", "id": rid, "result": {"protocolVersion": "2025-11-25", "capabilities": {"tools": {}}, "serverInfo": {"name": "pinduoduo-product-review-mcp", "version": "0.1.0"}}}
         elif method == "notifications/initialized":
             continue
         elif method == "tools/list":

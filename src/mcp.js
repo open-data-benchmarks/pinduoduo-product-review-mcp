@@ -73,7 +73,7 @@ function send(msg) {
 export async function handleRpc(req) {
   const { id, method, params = {} } = req;
   if (method === "initialize") {
-    return { jsonrpc: "2.0", id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "pinduoduo-product-review-mcp", version: "0.1.0" } } };
+    return { jsonrpc: "2.0", id, result: { protocolVersion: "2025-11-25", capabilities: { tools: {} }, serverInfo: { name: "pinduoduo-product-review-mcp", version: "0.1.0" } } };
   }
   if (method === "notifications/initialized") return null;
   if (method === "tools/list") return { jsonrpc: "2.0", id, result: { tools: TOOLS } };

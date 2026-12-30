@@ -14,5 +14,5 @@
 | **`$30.00 / 1K`** | `$0.03` | Pay-as-you-go USD (`$0/mo`) | `channel_feed`, `flash_sales`, `live_ranking`, `subsidy_products` |
 | **Failed Synchronous Calls** | **Not charged** | Failed synchronous calls are not charged | All sync endpoints |
 
-- Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/social/catalog?platform=pinduoduo` (`183` platforms / `1,872` data capabilities + `17` AI search tools)
+- Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/social/catalog?platform=pinduoduo` (`183` platforms / `1,873` data capabilities + `17` AI search tools)
 - **No-Signup Instant Key (from `$10` USD)**: [https://everyinfra.com/en/prepaid?ref=d2-pddmcp-pdd-1230](https://everyinfra.com/en/prepaid?ref=d2-pddmcp-pdd-1230) · **API Docs**: [https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-bill-b1](https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-bill-b1)
